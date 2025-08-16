@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Job Application</h1>
+    <form id="jobForm">
+      <div class="row">
+        <input type="text" id="firstName" placeholder="First Name" required />
+        <input type="text" id="lastName" placeholder="Last Name" required />
+      </div>
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="phone" placeholder="Phone Number" required />
+      <input type="text" id="city" placeholder="City" required />
+
+      <select id="experience" required>
+        <option value="">Select Experience Range</option>
+        <option value="0-2">0-2 years</option>
+        <option value="2-4">2-4 years</option>
+        <option value="4-5">4-5 years</option>
+        <option value="5+">5+ years</option>
+      </select>
+
+      <textarea id="skills" placeholder="List your skills (comma-separated)"></textarea>
+
+      <input type="text" id="degree" placeholder="Highest Degree" required />
+      <input type="text" id="university" placeholder="University Name" required />
+
+      <input type="url" id="linkedin" placeholder="LinkedIn Profile URL" />
+      <input type="url" id="portfolio" placeholder="Portfolio URL" />
+
+      <input type="url" id="resumeLink" name="resume" placeholder="Resume Drive Link URL" required />
+      <input type="url" id="coverLetterLink" name="coverLetter" placeholder="Cover Letter Drive Link URL" required />
+
+
+      <input type="date" id="available_from" placeholder="Available From" required />
+
+      <select id="workType" required>
+        <option value="">Preferred Work Type</option>
+        <option value="Onsite">Onsite</option>
+        <option value="Remote">Remote</option>
+        <option value="Hybrid">Hybrid</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
